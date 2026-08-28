@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/hero/:path*", "destination": "/hero/index.html" },
+    { "source": "/untitled/:path*", "destination": "/untitled/index.html" }
+  ]
+}

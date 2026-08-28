@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@plugin "tailwindcss-animate";
+@plugin "tailwindcss-react-aria-components";
+
+@theme {
+  --font-body: "Inter Variable", Inter, system-ui, sans-serif;
+  --font-display: "Inter Variable", Inter, system-ui, sans-serif;
+
+  --color-brand-50: rgb(239 246 255);
+  --color-brand-100: rgb(219 234 254);
+  --color-brand-200: rgb(191 219 254);
+  --color-brand-300: rgb(147 197 253);
+  --color-brand-400: rgb(96 165 250);
+  --color-brand-500: rgb(59 130 246);
+  --color-brand-600: rgb(37 99 235);
+  --color-brand-700: rgb(29 78 216);
+  --color-brand-800: rgb(30 64 175);
+  --color-brand-900: rgb(30 58 138);
+
+  --color-gray-25: rgb(252 252 253);
+  --color-gray-50: rgb(249 250 251);
+  --color-gray-100: rgb(243 244 246);
+  --color-gray-200: rgb(229 231 235);
+  --color-gray-300: rgb(209 213 219);
+  --color-gray-400: rgb(156 163 175);
+  --color-gray-500: rgb(107 114 128);
+  --color-gray-600: rgb(75 85 99);
+  --color-gray-700: rgb(55 65 81);
+  --color-gray-800: rgb(31 41 55);
+  --color-gray-900: rgb(17 24 39);
+  --color-gray-950: rgb(3 7 18);
+
+  --color-success-50: rgb(236 253 245);
+  --color-success-100: rgb(209 250 229);
+  --color-success-500: rgb(16 185 129);
+  --color-success-600: rgb(5 150 105);
+  --color-success-700: rgb(4 120 87);
+
+  --color-error-50: rgb(254 243 242);
+  --color-error-100: rgb(254 228 226);
+  --color-error-500: rgb(239 68 68);
+  --color-error-600: rgb(220 38 38);
+  --color-error-700: rgb(185 28 28);
+
+  --color-warning-50: rgb(255 251 235);
+  --color-warning-500: rgb(245 158 11);
+
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+
+  --shadow-xs: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0px 1px 3px rgba(0, 0, 0, 0.1), 0px 1px 2px -1px rgba(0, 0, 0, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-body);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-gray-50);
+  color: var(--color-gray-900);
+}
