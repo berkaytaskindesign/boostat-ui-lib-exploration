@@ -144,7 +144,7 @@ export default function PromptsPage() {
           ))}
         </div>
 
-        <div className="overflow-x-auto rounded-xl bg-white">
+        <div className="overflow-x-auto rounded-xl">
           <Table>
             <Table.ScrollContainer>
               <Table.Content
