@@ -11,34 +11,29 @@ import {
 } from "@shared/icons";
 
 const navItems = [
-  { label: "Projects", icon: Folder01Icon, to: "#" },
-  { label: "Triggers", icon: FlashIcon, to: "#" },
-  { label: "Shared", icon: Share01Icon, to: "/hero/" },
+  { id: "projects", label: "Projects", icon: Folder01Icon, to: "#" },
+  { id: "triggers", label: "Triggers", icon: FlashIcon, to: "#" },
+  { id: "shared", label: "Shared", icon: Share01Icon, to: "/hero/" },
 ];
 
 export function Sidebar() {
   return (
-    <aside className="flex w-64 shrink-0 flex-col border-r border-gray-200 bg-white">
-      <div className="px-6 py-5">
+    <aside className="flex w-64 shrink-0 flex-col border-r border-separator bg-surface">
+      <div className="border-b border-separator px-6 py-5">
         <a href="/" className="text-xl font-bold text-gray-900 hover:text-gray-700">
           boostat
         </a>
       </div>
 
-      <nav className="flex-1 space-y-1 px-3">
+      <nav className="flex-1 space-y-1 overflow-y-auto p-2">
         {navItems.map((item) => {
-          const active = item.label === "Shared";
+          const active = item.id === "shared";
           return (
-            <Link key={item.label} to={item.to} className="block">
+            <Link key={item.id} to={item.to} className="block">
               <Button
                 variant={active ? "secondary" : "ghost"}
-                className={`relative w-full justify-start gap-3 ${
-                  active ? "bg-gray-50 font-medium text-gray-900" : "text-gray-600"
-                }`}
+                className="w-full justify-start gap-3"
               >
-                {active && (
-                  <span className="absolute right-0 top-1/2 h-6 w-1 -translate-y-1/2 rounded-l bg-blue-600" />
-                )}
                 <Icon icon={item.icon} size={16} />
                 {item.label}
               </Button>
@@ -47,20 +42,17 @@ export function Sidebar() {
         })}
       </nav>
 
-      <div className="border-t border-gray-200 px-3 py-4 space-y-1">
-        <Button variant="ghost" className="w-full justify-start gap-3 text-gray-600">
+      <div className="space-y-1 border-t border-separator px-2 py-4">
+        <Button variant="ghost" className="w-full justify-start gap-3">
           <Icon icon={UserIcon} size={16} />
           Profile
         </Button>
-        <Button variant="ghost" className="w-full justify-start gap-3 text-red-600">
+        <Button variant="ghost" className="w-full justify-start gap-3 text-danger">
           <Icon icon={Logout01Icon} size={16} />
           Log Out
         </Button>
         <a href="/" className="mt-2 block">
-          <Button
-            variant="secondary"
-            className="w-full justify-start gap-2 text-gray-700"
-          >
+          <Button variant="secondary" className="w-full justify-start gap-2">
             <Icon icon={ArrowLeft01Icon} size={16} />
             All demos
           </Button>
